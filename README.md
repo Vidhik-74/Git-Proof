@@ -1,1 +1,2 @@
-Repository shows branching, merging and commit history
+Git Branching Proof
+repository demonstrating branching, merging and commit history
